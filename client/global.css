@@ -25,8 +25,8 @@
   :root {
     @variant light {
       /* Base Colors */
-      --background: #fafafa;
-      --foreground: var(--eclipse);
+      --background: #F0F0F3;
+      --foreground: #2D3436;
 
       /* Surface: Used for non-overlay components (cards, accordions, disclosure groups) */
       --surface: var(--white);
